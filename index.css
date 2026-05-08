@@ -1,0 +1,48 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 241px;
+}
+
+.u-section-1 .u-text-1 {
+  margin: 42px -50px 42px auto;
+} .u-section-2 {
+  background-image: url("images/photo-1744339700066-f479e325cec1.jpeg");
+}
+
+.u-section-2 .u-sheet-1 {
+  min-height: 647px;
+}
+
+@media (max-width: 1199px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 533px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 408px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 306px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 193px;
+  }
+}.u-section-3 .u-sheet-1 {
+  min-height: 404px;
+}
+
+.u-section-3 .u-text-1 {
+  margin: 60px 0;
+}
+
+.u-section-3 .u-btn-1 {
+  background-image: none;
+  padding: 0;
+}
